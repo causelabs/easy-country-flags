@@ -1,0 +1,13 @@
+{
+  "name": "easy-country-flags",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build script to copy flag-icons SVGs (4x3 and 1x1) into the plugin.",
+  "scripts": {
+    "copy-flags": "node scripts/copy-flags.mjs",
+    "postinstall": "npm run copy-flags"
+  },
+  "dependencies": {
+    "flag-icons": "^7.5.0"
+  }
+}

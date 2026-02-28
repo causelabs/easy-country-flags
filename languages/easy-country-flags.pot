@@ -1,0 +1,19 @@
+# Copyright (C) 2025 Easy Country Flags
+# This file is distributed under the same license as the Easy Country Flags package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Easy Country Flags 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CauseLabs/easy-country-flags\n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-ecf-shortcode.php:71
+#. translators: %s: ISO country code (e.g. US, DE) used as fallback when no title is provided
+msgid "Flag: %s"
+msgstr ""
